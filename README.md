@@ -1,0 +1,4 @@
+Classroom Device Manager
+Classroom Device Manager is a simple command-line Python application designed to help manage classroom equipment. It provides an interactive interface with terminal animations and clear screens for a smooth user experience.
+The program allows users to add new devices with an automatic ID and location, view the complete inventory, search for a specific device by name, and update a device status to Online, Offline, or Under Maintenance. All data is stored in memory during the execution.
+To run the project, make sure Python 3 is installed on your system. Clone the repository, open your terminal in the project folder, and run the file using the command python "Assessment Script.py". You can then navigate through the main menu options from 1 to 5 to manage your devices or exit the application. The project is built entirely using Python and its standard built-in libraries os, sys, and time.
